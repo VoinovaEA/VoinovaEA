@@ -1,16 +1,25 @@
-## Hi there 👋
+# Здравствуйте, меня зовут Екатерина! 👋
 
-<!--
-**VoinovaEA/VoinovaEA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студентка 3-го курса направления «Бизнес-информатика» в РАНХиГС (RANEPA).  
+Изучаю анализ данных, проектирование баз данных, распределённые системы и имитационное моделирование.
 
-Here are some ideas to get you started:
+### Технологии и инструменты
+* **Программирование:** Python, SQL
+* **Базы данных:** PostgreSQL, ClickHouse
+* **Брокеры и архитектура:** RabbitMQ, RPC, микросервисные и распределённые системы
+* **Моделирование и аналитика:** AnyLogic, Jupyter Notebook
+* **Инструменты:** pgAdmin, GitHub, 1C
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Сертификаты и конференции
+* **PG BootCamp Russia 2026** — участница конференции российского сообщества PostgreSQL (Москва, 2026).
+* **«Лучший по Python. Часть 2» (Stepik)** — сертификат об успешном окончании курса.
+
+### Мои проекты и репозитории
+* [Курсовая работа и сертификаты](https://github.com/VoinovaEA/coursework-and-certificates) — реализация БД для анализа пассажиропотоков транспортной компании 
+* [Базы данных и SQL](https://github.com/VoinovaEA/sql) — сложные SQL-запросы, оконные функции, оптимизация, ClickHouse и RabbitMQ
+* [Распределённые системы](https://github.com/VoinovaEA/distributed-systems) — клиент-серверная архитектура, RPC-сервисы, обнаружение отказов и безопасность
+* [Практикум по Python](https://github.com/VoinovaEA/python-data-analysis) — лабораторные работы, алгоритмы и структуры данных
+* [Имитационное моделирование](https://github.com/VoinovaEA/AnyLogic-Project) — модели в среде AnyLogic
+
+### Контакты
+* **Электронная почта:** ekater.voinova@yandex.ru
